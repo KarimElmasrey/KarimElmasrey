@@ -21,5 +21,6 @@ E-commerce platform built with Node.js and MongoDB, featuring authentication, ro
 
 ## Connect With Me
 
+- Portfolio: [karimelmasrey.github.io](https://karimelmasrey.github.io/)
 - LinkedIn: [linkedin.com/in/karim-elmasrey](https://www.linkedin.com/in/karim-elmasrey)
 - Email: workkarim35@gmail.com
