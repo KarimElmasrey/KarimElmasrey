@@ -2,7 +2,7 @@
 
 **Full Stack Developer** based in Nasr City, Cairo, Egypt. I build responsive web applications and e-commerce solutions with React, Node.js, and Express.
 
-Third-year student at the Institute of Computers and Management Information Systems (expected graduation: 2027).
+Final-year student at the Institute of Computers and Management Information Systems (expected graduation: 2027).
 
 ## Tech Stack
 
